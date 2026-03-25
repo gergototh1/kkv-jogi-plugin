@@ -1,0 +1,63 @@
+# KKV Jogi Csapat — Skill Csomag
+
+> 10 specializált AI jogi skill + 1 router, ami egy KKV teljes jogi osztályát helyettesíti.
+> Magyar jogszabályok valós szövegéből dolgozik, nem hallucinál.
+
+## Mit csinál?
+
+Tegyél fel bármilyen jogi kérdést természetes magyarul:
+
+- "Hány nap szabadság jár egy 35 éves munkavállalónak?"
+- "GDPR-kompatibilis az adatkezelési tájékoztatóm?"
+- "Ellenőrizd le ezt a bérleti szerződést"
+- "Kell-e ÁSZF a webshopomhoz?"
+- "Hogyan kell fizetési meghagyást benyújtani?"
+- "Kell-e védjegyoltalmat bejegyeztetnem?"
+
+A router felismeri a jogterületet, meghívja a megfelelő skill-t,
+és 🟢/🟡/🔴/⛔ kockázatszinttel + pontos törvényhivatkozásokkal válaszol.
+
+## 10 skill, 1 router
+
+| Skill | Jogterület | Kulcstörvények |
+|---|---|---|
+| kkv-munkajog | Munkajog | Mt. (2012. évi I. tv.) |
+| kkv-gdpr | Adatvédelem | Infotv., GDPR |
+| kkv-szerzodes | Szerződési jog | Ptk. (2013. évi V. tv.) |
+| kkv-fogyasztovedelmi | Fogyasztóvédelem | Fgytv., e-ker. tv. |
+| kkv-cegjog | Cégjog | Ctv., Ptk. |
+| kkv-ado | Adójog | Art., ÁFA tv., TAO tv. |
+| kkv-engedelyek | Hatósági engedélyek | Ágazati jogszabályok |
+| kkv-ingatlan | Ingatlan és bérlet | Ptk., Lakás tv. |
+| kkv-koveteleskezeles | Követeléskezelés | Pp., Vht. |
+| kkv-szellemi-tulajdon | Szellemi tulajdon | Szt., Vt., szerzői jogi tv. |
+| **kkv-jogi-router** | **Orchestrátor** | Automatikus routing |
+
+## Hogyan működik?
+
+1. **Kérdés** — természetes magyar szöveg
+2. **Router** — felismeri a jogterületet
+3. **Skill** — az MCP-n keresztül lekérdezi a valós törvényszöveget
+4. **Válasz** — kockázatszint + teendők + pontos § hivatkozás
+
+## Gyors telepítés
+
+### 1. Skills másolása
+```bash
+git clone https://github.com/gergototh1/kkv-jogi-csapat.git
+cp -r kkv-jogi-csapat/skills/* ~/.claude/skills/
+```
+
+### 2. MCP csatlakoztatás (válassz egyet)
+
+**A) Közvetlen URL (legegyszerűbb):**
+Claude.ai → Settings → Add MCP → `https://magyar-jogszabaly-mcp.run.tools/mcp`
+
+### 3. Használat
+`/kkv-jogi-router` majd írd be a kérdésed.
+
+## Esettanulmány
+→ [gergototh.co/esettanulmanyok/kkv-jogi-csapat](https://gergototh.co/esettanulmanyok/kkv-jogi-csapat)
+
+## Licensz
+MIT
