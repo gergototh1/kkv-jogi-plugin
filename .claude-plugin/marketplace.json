@@ -11,7 +11,7 @@
       "name": "kkv-jogi-csapat",
       "source": "./kkv-jogi-csapat",
       "description": "Magyar KKV virtualis jogi csapat — munkajog, GDPR, szerzodes, ado, cegjog es meg 5 terulet",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "legal",
       "tags": ["hungarian", "legal", "kkv", "law", "magyar", "jog"]
     }
