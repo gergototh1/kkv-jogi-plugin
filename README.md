@@ -87,6 +87,7 @@ Manuális frissítés:
 ## Esettanulmány
 
 → [gergototh.co/esettanulmanyok/kkv-jogi-csapat](https://gergototh.co/esettanulmanyok/kkv-jogi-csapat)
+→ [gergototh.co/articles/kkv-jogi-csapat-plugin](https://gergototh.co/articles/kkv-jogi-csapat-plugin)
 
 ## Adatforrás
 
