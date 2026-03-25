@@ -1,7 +1,24 @@
-# KKV Jogi Csapat — Skill Csomag
+# KKV Jogi Csapat — Claude Plugin
 
 > 10 specializált AI jogi skill + 1 router, ami egy KKV teljes jogi osztályát helyettesíti.
 > Magyar jogszabályok valós szövegéből dolgozik, nem hallucinál.
+
+## Telepítés
+
+### Claude Code (CLI / VSCode)
+
+```bash
+/plugin marketplace add gergototh1/kkv-jogi-csapat
+/plugin install kkv-jogi-csapat@kkv-jogi-csapat
+```
+
+### Claude Desktop (Cowork)
+
+1. Customize → Plugins → **Add marketplace**
+2. Írd be: `gergototh1/kkv-jogi-csapat`
+3. Kattints **Install** a pluginra
+
+Kész — az MCP szerver és mind a 11 skill automatikusan elérhető.
 
 ## Mit csinál?
 
@@ -16,6 +33,10 @@ Tegyél fel bármilyen jogi kérdést természetes magyarul:
 
 A router felismeri a jogterületet, meghívja a megfelelő skill-t,
 és 🟢/🟡/🔴/⛔ kockázatszinttel + pontos törvényhivatkozásokkal válaszol.
+
+## Használat
+
+`/kkv-jogi-router` majd írd be a kérdésed.
 
 ## 10 skill, 1 router
 
@@ -40,26 +61,17 @@ A router felismeri a jogterületet, meghívja a megfelelő skill-t,
 3. **Skill** — az MCP-n keresztül lekérdezi a valós törvényszöveget
 4. **Válasz** — kockázatszint + teendők + pontos § hivatkozás
 
-## Gyors telepítés
+## MCP szerver
 
-### 1. Skills másolása
-```bash
-git clone https://github.com/gergototh1/kkv-jogi-csapat.git
-cp -r kkv-jogi-csapat/skills/* ~/.claude/skills/
-```
+A plugin a [magyar-jogszabaly-mcp](https://magyar-jogszabaly-mcp.run.tools) szerverre támaszkodik (4 300+ magyar törvény, naponta frissül az njt.hu-ról).
 
-### 2. MCP csatlakoztatás (válassz egyet)
+A plugin telepítésekor az MCP szerver automatikusan bekötődik. Ha külön is hozzá szeretnéd adni:
 
-**A) Smithery (legegyszerűbb):**
-[smithery.ai/server/gergototh/magyar-jogszabaly-mcp](https://smithery.ai/server/gergototh/magyar-jogszabaly-mcp) → egy kattintás
-
-**B) Közvetlen URL:**
-Claude.ai → Settings → Add MCP → `https://magyar-jogszabaly-mcp.run.tools/mcp`
-
-### 3. Használat
-`/kkv-jogi-router` majd írd be a kérdésed.
+- **Smithery:** [smithery.ai/server/gergototh/magyar-jogszabaly-mcp](https://smithery.ai/server/gergototh/magyar-jogszabaly-mcp)
+- **Közvetlen URL:** `https://magyar-jogszabaly-mcp.run.tools/mcp`
 
 ## Esettanulmány
+
 → [gergototh.co/esettanulmanyok/kkv-jogi-csapat](https://gergototh.co/esettanulmanyok/kkv-jogi-csapat)
 
 ## Adatforrás
