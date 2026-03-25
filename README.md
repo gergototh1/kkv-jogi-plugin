@@ -70,6 +70,21 @@ A plugin telepítésekor az MCP szerver automatikusan bekötődik. Ha külön is
 - **Smithery:** [smithery.ai/server/gergototh/magyar-jogszabaly-mcp](https://smithery.ai/server/gergototh/magyar-jogszabaly-mcp)
 - **Közvetlen URL:** `https://magyar-jogszabaly-mcp.run.tools/mcp`
 
+## Frissítés
+
+A plugin automatikusan frissíthető, ha bekapcsolod az auto-update-et:
+Plugins → Marketplaces → kkv-jogi-csapat → **Enable auto-update**
+
+Manuális frissítés:
+```bash
+# Claude Code
+/plugin marketplace update kkv-jogi-csapat
+/plugin update kkv-jogi-csapat@kkv-jogi-csapat
+
+# Claude Desktop
+# Plugins → Marketplaces → Update
+```
+
 ## Esettanulmány
 
 → [gergototh.co/esettanulmanyok/kkv-jogi-csapat](https://gergototh.co/esettanulmanyok/kkv-jogi-csapat)
