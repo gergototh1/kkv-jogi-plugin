@@ -1,0 +1,19 @@
+{
+  "name": "kkv-jogi-csapat",
+  "owner": {
+    "name": "Toth Gergo"
+  },
+  "metadata": {
+    "description": "Magyar KKV jogi skill csomag — 10 jogterulet, valos torvenyszoveg, MCP alapu"
+  },
+  "plugins": [
+    {
+      "name": "kkv-jogi-csapat",
+      "source": "./",
+      "description": "Magyar KKV virtualis jogi csapat — munkajog, GDPR, szerzodes, ado, cegjog es meg 5 terulet",
+      "version": "1.0.0",
+      "category": "legal",
+      "tags": ["hungarian", "legal", "kkv", "law", "magyar", "jog"]
+    }
+  ]
+}
