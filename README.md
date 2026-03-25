@@ -50,7 +50,10 @@ cp -r kkv-jogi-csapat/skills/* ~/.claude/skills/
 
 ### 2. MCP csatlakoztatás (válassz egyet)
 
-**A) Közvetlen URL (legegyszerűbb):**
+**A) Smithery (legegyszerűbb):**
+[smithery.ai/server/gergototh/magyar-jogszabaly-mcp](https://smithery.ai/server/gergototh/magyar-jogszabaly-mcp) → egy kattintás
+
+**B) Közvetlen URL:**
 Claude.ai → Settings → Add MCP → `https://magyar-jogszabaly-mcp.run.tools/mcp`
 
 ### 3. Használat
@@ -59,5 +62,14 @@ Claude.ai → Settings → Add MCP → `https://magyar-jogszabaly-mcp.run.tools/
 ## Esettanulmány
 → [gergototh.co/esettanulmanyok/kkv-jogi-csapat](https://gergototh.co/esettanulmanyok/kkv-jogi-csapat)
 
+## Adatforrás
+
+A [Hungarian Law MCP](https://github.com/Ansvar-Systems/Hungarian-law-mcp) nyílt forráskódú szerverre épül (Ansvar Systems, Apache-2.0). Az adatbázis a [Nemzeti Jogszabálytár](https://njt.hu) hivatalos forrásából frissül naponta.
+
 ## Licensz
+
 MIT
+
+---
+
+*Készítette: [Tóth Gergő](https://gergototh.co) · [GitHub](https://github.com/gergototh1) · [Smithery](https://smithery.ai/server/gergototh/magyar-jogszabaly-mcp)*
