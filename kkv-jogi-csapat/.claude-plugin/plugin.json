@@ -9,6 +9,5 @@
   "homepage": "https://github.com/gergototh1/kkv-jogi-csapat",
   "repository": "https://github.com/gergototh1/kkv-jogi-csapat",
   "license": "MIT",
-  "keywords": ["hungarian", "legal", "kkv", "law", "magyar", "jog"],
-  "mcpServers": "./.mcp.json"
+  "keywords": ["hungarian", "legal", "kkv", "law", "magyar", "jog"]
 }
