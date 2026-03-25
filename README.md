@@ -63,7 +63,7 @@ A router felismeri a jogterületet, meghívja a megfelelő skill-t,
 
 ## MCP szerver
 
-A plugin a [magyar-jogszabaly-mcp](https://law.49-13-169-95.nip.io) szerverre támaszkodik (4 300+ magyar törvény, naponta frissül az njt.hu-ról).
+A plugin a [magyar-jogszabaly-mcp](https://github.com/gergototh1/magyar-jogszabaly-mcp) szerverre támaszkodik (4 300+ magyar törvény, naponta frissül az njt.hu-ról).
 
 A plugin telepítésekor az MCP szerver automatikusan bekötődik. Ha külön is hozzá szeretnéd adni:
 
