@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "kkv-jogi-csapat",
-      "source": "./",
+      "source": "./kkv-jogi-csapat",
       "description": "Magyar KKV virtualis jogi csapat — munkajog, GDPR, szerzodes, ado, cegjog es meg 5 terulet",
       "version": "1.0.0",
       "category": "legal",
