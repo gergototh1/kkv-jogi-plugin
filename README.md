@@ -63,12 +63,11 @@ A router felismeri a jogterületet, meghívja a megfelelő skill-t,
 
 ## MCP szerver
 
-A plugin a [magyar-jogszabaly-mcp](https://magyar-jogszabaly-mcp.run.tools) szerverre támaszkodik (4 300+ magyar törvény, naponta frissül az njt.hu-ról).
+A plugin a [magyar-jogszabaly-mcp](https://law.49-13-169-95.nip.io) szerverre támaszkodik (4 300+ magyar törvény, naponta frissül az njt.hu-ról).
 
 A plugin telepítésekor az MCP szerver automatikusan bekötődik. Ha külön is hozzá szeretnéd adni:
 
-- **Smithery:** [smithery.ai/server/gergototh/magyar-jogszabaly-mcp](https://smithery.ai/server/gergototh/magyar-jogszabaly-mcp)
-- **Közvetlen URL:** `https://magyar-jogszabaly-mcp.run.tools/mcp`
+- **URL:** `https://law.49-13-169-95.nip.io/mcp`
 
 ## Frissítés
 
@@ -99,4 +98,4 @@ MIT
 
 ---
 
-*Készítette: [Tóth Gergő](https://gergototh.co) · [GitHub](https://github.com/gergototh1) · [Smithery](https://smithery.ai/server/gergototh/magyar-jogszabaly-mcp)*
+*Készítette: [Tóth Gergő](https://gergototh.co) · [GitHub](https://github.com/gergototh1)*
