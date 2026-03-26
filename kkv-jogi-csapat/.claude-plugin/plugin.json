@@ -6,8 +6,8 @@
     "name": "Toth Gergo",
     "url": "https://gergototh.co"
   },
-  "homepage": "https://github.com/gergototh1/kkv-jogi-csapat",
-  "repository": "https://github.com/gergototh1/kkv-jogi-csapat",
+  "homepage": "https://github.com/gergototh1/kkv-jogi-plugin",
+  "repository": "https://github.com/gergototh1/kkv-jogi-plugin",
   "license": "MIT",
   "keywords": ["hungarian", "legal", "kkv", "law", "magyar", "jog"]
 }

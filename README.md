@@ -8,21 +8,21 @@
 ### Claude Code (CLI / VSCode)
 
 ```bash
-/plugin marketplace add gergototh1/kkv-jogi-csapat
-/plugin install kkv-jogi-csapat@kkv-jogi-csapat
+/plugin marketplace add gergototh1/kkv-jogi-plugin
+/plugin install kkv-jogi-csapat@kkv-jogi-plugin
 ```
 
 ### Claude Desktop (Cowork)
 
 1. Customize → Plugins → **Add marketplace**
-2. Írd be: `gergototh1/kkv-jogi-csapat`
+2. Írd be: `gergototh1/kkv-jogi-plugin`
 3. Kattints **Install** a pluginra
 
 Kész — az MCP szerver és mind a 11 skill automatikusan elérhető.
 
 ### Claude.ai (web)
 
-1. Customize → Plugins → **Add marketplace** → `gergototh1/kkv-jogi-csapat` → Install
+1. Customize → Plugins → **Add marketplace** → `gergototh1/kkv-jogi-plugin` → Install
 2. Customize → Connectors → **magyar-jogszabaly** → Install
 3. URL mezőbe írd be: `https://law.49-13-169-95.nip.io/mcp`
 4. Kattints **Add**
@@ -79,13 +79,13 @@ A plugin telepítésekor az MCP szerver automatikusan bekötődik. Ha külön is
 ## Frissítés
 
 A plugin automatikusan frissíthető, ha bekapcsolod az auto-update-et:
-Plugins → Marketplaces → kkv-jogi-csapat → **Enable auto-update**
+Plugins → Marketplaces → kkv-jogi-plugin → **Enable auto-update**
 
 Manuális frissítés:
 ```bash
 # Claude Code
-/plugin marketplace update kkv-jogi-csapat
-/plugin update kkv-jogi-csapat@kkv-jogi-csapat
+/plugin marketplace update kkv-jogi-plugin
+/plugin update kkv-jogi-csapat@kkv-jogi-plugin
 
 # Claude Desktop
 # Plugins → Marketplaces → Update
