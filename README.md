@@ -20,6 +20,13 @@
 
 Kész — az MCP szerver és mind a 11 skill automatikusan elérhető.
 
+### Claude.ai (web)
+
+1. Customize → Plugins → **Add marketplace** → `gergototh1/kkv-jogi-csapat` → Install
+2. Customize → Connectors → **magyar-jogszabaly** → Install
+3. URL mezőbe írd be: `https://law.49-13-169-95.nip.io/mcp`
+4. Kattints **Add**
+
 ## Mit csinál?
 
 Tegyél fel bármilyen jogi kérdést természetes magyarul:
