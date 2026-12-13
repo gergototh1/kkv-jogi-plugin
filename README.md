@@ -9,7 +9,7 @@
 
 ```bash
 /plugin marketplace add gergototh1/kkv-jogi-plugin
-/plugin install kkv-jogi-csapat@kkv-jogi-plugin
+/plugin install kkv-jogi-csapat@kkv-jogi-csapat
 ```
 
 ### Claude Desktop (Cowork)
